@@ -1,0 +1,7 @@
+services:
+  bifurcation-app:
+    build: .
+    working_dir: /app/bifurcation_graphs
+    command: ["python", "bifurcation graphs/run_smoke_test.py"]
+    volumes:
+      - ./dataset:/app/bifurcation_graphs/dataset
